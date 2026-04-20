@@ -1,0 +1,3 @@
+reportId,fieldAgent,latitude,longitude,description,reliability
+RPT001,Agent_Smith,40.7589,-73.9851,"Suspicious activity observed",4
+RPT002,Agent_Jones,40.7614,-73.9776,"All clear patrol",5

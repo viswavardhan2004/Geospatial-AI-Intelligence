@@ -1,0 +1,13 @@
+{
+  "source": "manual",
+  "title": "Social Media Activity Spike",
+  "description": "Increased posting frequency detected in target area",
+  "latitude": 40.7128,
+  "longitude": -74.0060,
+  "category": "social_media",
+  "timestamp": "2024-04-20T10:30:00Z",
+  "metadata": {
+    "platform": "Twitter",
+    "mentions": 145
+  }
+}
